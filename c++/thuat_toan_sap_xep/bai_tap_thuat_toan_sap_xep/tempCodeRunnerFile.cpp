@@ -1,0 +1,1 @@
+C:\Users\admin\Desktop\c++\thuat_toan_sap_xep\de_bai\cap_so_co_tong_nho_hon_k.png
